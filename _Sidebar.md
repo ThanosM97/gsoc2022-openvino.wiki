@@ -1,5 +1,5 @@
 * Getting Started
-    * [Home]()
+    * [Home](.)
     * Timeline
     * [Conditional Image Generation](./Conditional-Image-Generation)
     * [Knowledge Distillation](./Knowledge-Distillation-Framework)
