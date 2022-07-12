@@ -9,7 +9,7 @@
     * [Objectives](https://github.com/ThanosM97/gsoc2022-openvino/wiki/Objectives)
     * CIFAR-10
         * Dataset
-        * Black Box Distillation
+        * Black-Box Distillation
         * Network
 * Code
     * Dependencies
