@@ -1,7 +1,7 @@
 * Getting Started
-    * [Home](.)
+    * [Home](./)
     * Timeline
-    * [Conditional Image Generation](wiki/Conditional-Image-Generation)
+    * [Conditional Image Generation](./Conditional-Image-Generation)
     * [Knowledge Distillation](https://github.com/ThanosM97/gsoc2022-openvino/wiki/Knowledge-Distillation-Framework)
 * Project
     * [Problem Statement](https://github.com/ThanosM97/gsoc2022-openvino/wiki/Problem-Statement)
