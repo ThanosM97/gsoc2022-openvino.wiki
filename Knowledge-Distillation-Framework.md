@@ -1,12 +1,6 @@
 Training a GAN from scratch is an intricate procedure [[1]](#1), especially on complex datasets. In addition, the current state of the art models [[2]](#2)[[3]](#3) showcase a trend of scaling up to achieve better performance. So the question is whether or not it is possible to generate quality images using a smaller model. In Romero *et al.* (2014), the authors propose a Knowledge Distillation framework for network compression. In this framework the knowledge of a pre-trained teacher network (big model) is used to train a student network (small model), which is then able to achieve comparable results with the former’s, while requiring significantly fewer parameters. In Chang *et al.* (2020) [[5]](#5), the authors adopted this framework and proposed a black-box knowledge distillation method designed for GANs. Their proposed model, TinyGAN, successfully distils BigGAN, by achieving competitive performance, while reducing the number of parameters by a factor of 16.
 
 
-<p align="center">
-<img src="https://user-images.githubusercontent.com/41332813/178452693-4840094b-43cc-4e1f-a96e-eff92c7bf416.png" alt="KD:TinyGAN" width="600"/>
-</p>
-<p align="center"> Illustration of the proposed pipeline and the distillation objectives in Chang et al. (2020) <a href="#5">[5]</a>. </p>
-
-
 **References**
 
 <a id="1">[1]</a> Salimans, Tim, et al. "Improved techniques for training gans." Advances in neural information processing systems 29 (2016).
