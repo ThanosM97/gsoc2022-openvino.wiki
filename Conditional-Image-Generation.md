@@ -1,7 +1,7 @@
 <p align="center">
 <img src="https://user-images.githubusercontent.com/41332813/178507687-ef6f91ce-6f18-4139-8904-ec39869eae92.jpg" alt="CGAN" width="600"/>
 </p>
-<p align="center"> Overview of Conditional GAN </p>
+<p align="center"> Overview of a Conditional GAN </p>
 
 Image Generation is a task of Computer Vision that has been long researched in the literature. Studies leverage Generative Adversarial Networks (GANs) [[1]](#1), which using only a random noise vector as input can produce synthetic images. Recent models [[2]](#2) are able to generate images that are indistinguishable from real ones, even in complex datasets such as ImageNet [[3]](#3). Although this is an interesting task, a more practical one, and also more complex, is the task of Conditional Image Generation. It refers to the task of Computer Vision, in which a generative model is used to synthesize realistic-looking images based on input conditions. The conditions could be attributes, text descriptions, or class labels, among others. Recent advances in this topic present models [[4]](#4)[[5]](#5) that are able to generate high-quality and high-fidelity images, but at the expense of millions of parameters that require substantial computational resources.
 
