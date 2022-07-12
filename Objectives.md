@@ -1,3 +1,8 @@
+<p align="center">
+<img src="https://user-images.githubusercontent.com/41332813/178477810-0e94f284-b55e-484f-b461-aa0848b9e525.png" alt="Objectives TinyGAN" width="600"/>
+</p>
+<p align="center"> Illustration of the training objectives in Chang et al. (2020) <a href="#1">[1]</a>. </p>
+
 The main goal of the knowledge distillation framework is for the student’s generator to approximate the distribution of the teacher’s generator, or mimic its functionality. With this goal in mind, we leverage the objectives described in [[1]](#1). In particular, the authors propose the following objective for the generator:
 
 ```math
