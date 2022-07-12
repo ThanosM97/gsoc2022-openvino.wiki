@@ -1,15 +1,15 @@
 * Getting Started
-    * [Home](./)
+    * [Home](.)
     * Timeline
     * [Conditional Image Generation](./Conditional-Image-Generation)
-    * [Knowledge Distillation](https://github.com/ThanosM97/gsoc2022-openvino/wiki/Knowledge-Distillation-Framework)
+    * [Knowledge Distillation](./Knowledge-Distillation-Framework)
 * Project
-    * [Problem Statement](https://github.com/ThanosM97/gsoc2022-openvino/wiki/Problem-Statement)
-    * [Black-Box Distillation](https://github.com/ThanosM97/gsoc2022-openvino/wiki/Black-Box-Distillation)
-    * [Objectives](https://github.com/ThanosM97/gsoc2022-openvino/wiki/Objectives)
+    * [Problem Statement](./Problem-Statement)
+    * [Black-Box Distillation](./Black-Box-Distillation)
+    * [Objectives](./Objectives)
     * CIFAR-10
-        * [Dataset](https://github.com/ThanosM97/gsoc2022-openvino/wiki/CIFAR10)
-        * [Black-Box Distillation](https://github.com/ThanosM97/gsoc2022-openvino/wiki/CIFAR10-Black-Box-Distillation)
+        * [Dataset](./CIFAR10)
+        * [Black-Box Distillation](./CIFAR10-Black-Box-Distillation)
         * Network
 * Code
     * Dependencies
