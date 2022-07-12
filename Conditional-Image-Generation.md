@@ -1,6 +1,7 @@
 Image Generation is a task of Computer Vision that has been long researched in the literature. Studies leverage Generative Adversarial Networks (GANs) [[1]](#1), which using only a random noise vector as input can produce synthetic images. Recent models [[2]](#2) are able to generate images that are indistinguishable from real ones, even in complex datasets such as ImageNet [[3]](#3). Although this is an interesting task, a more practical one, and also more complex, is the task of Conditional Image Generation. It refers to the task of Computer Vision, in which a generative model is used to synthesize realistic-looking images based on input conditions. The conditions could be attributes, text descriptions, or class labels, among others. Recent advances in this topic present models [[4]](#4)[[5]](#5) that are able to generate high-quality and high-fidelity images, but at the expense of millions of parameters that require substantial computational resources. 
 
-### References
+**References**
+
 <a id="1">[1]</a> Goodfellow, Ian, et al. "Generative adversarial nets." Advances in neural information processing systems 27 (2014).
 
 <a id="2">[2]</a> Sauer, Axel, Katja Schwarz, and Andreas Geiger. "Stylegan-xl: Scaling stylegan to large diverse datasets." arXiv preprint arXiv:2202.00273 1 (2022).
