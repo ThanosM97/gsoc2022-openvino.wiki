@@ -1,16 +1,15 @@
-* Getting Started
-    * [Home](.)
-    * Timeline
+* [Home](.)
+* Timeline
+* Project
     * [Conditional Image Generation](./Conditional-Image-Generation)
     * [Knowledge Distillation](./Knowledge-Distillation-Framework)
-* Project
     * [Problem Statement](./Problem-Statement)
     * [Black-Box Distillation](./Black-Box-Distillation)
     * [Objectives](./Objectives)
     * CIFAR-10
         * [Dataset](./CIFAR10)
-        * [Black-Box Distillation](./CIFAR10-Black-Box-Distillation)
-        * Network
+        * [Teacher Network](./Teacher-Network)
+        * Student Network
 * Code
     * Dependencies
     * Training
