@@ -11,6 +11,6 @@
         * [Teacher Network](./Teacher-Network)
         * Student Network
 * Code
-    * Dependencies
+    * Getting Started
     * Training
     * Evaluation
