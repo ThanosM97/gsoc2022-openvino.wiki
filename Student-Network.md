@@ -12,6 +12,6 @@ DiStyleGAN's discriminator consists of 4 consecutive Downsampling blocks (4x4 st
 
 The initial four downsampling blocks of the Discriminator are the ones producing the feature maps used in the [objective function](../Objectives) for the Feature Loss.
 
-**References**
+## References
 
 <a id="1">[1]</a> He, Kaiming, et al. "Deep residual learning for image recognition." Proceedings of the IEEE conference on computer vision and pattern recognition. 2016.
