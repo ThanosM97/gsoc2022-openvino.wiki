@@ -11,7 +11,7 @@
     * CIFAR-10
         * [Dataset](./CIFAR10)
         * [Teacher Network](./Teacher-Network)
-        * Student Network
+        * [Student Network](./Student-Network)
 * Code
     * Getting Started
     * Training
