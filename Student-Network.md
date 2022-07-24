@@ -10,7 +10,7 @@ Initially, the class condition (one-hot encoding) is projected to 128 dimensions
 ## Discriminator
 DiStyleGAN's discriminator consists of 4 consecutive Downsampling blocks (4x4 strided-convolution, Spectral Normalization, and a LeakyReLU), with each of them reducing the spatial size of the input image by a factor of 2. Subsequently, the logit is concatenated with the class condition embedding and passed through two convolutions to produce the class-conditional discriminator loss.
 
-The initial four downsampling blocks of the Discriminator are the ones producing the feature maps used in the [objective function](../Objectives) for the Feature Loss.
+The initial four downsampling blocks of the Discriminator are the ones producing the feature maps used in the [objective function](./Objectives) for the Feature Loss.
 
 ## References
 
