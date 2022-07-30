@@ -1,6 +1,6 @@
 * [Home](.)
 * Timeline
-* Project
+* PART I
     * [Conditional Image Generation](./Conditional-Image-Generation)
     * [Knowledge Distillation](./Knowledge-Distillation-Framework)
     * [Problem Statement](./Problem-Statement)
@@ -10,6 +10,7 @@
         * [Dataset](./CIFAR10)
         * [Teacher Network](./Teacher-Network)
         * [Student Network](./Student-Network)
+* PART II
 * Code
     * Getting Started
     * Training
