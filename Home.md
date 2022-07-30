@@ -3,6 +3,6 @@
 </p>
 
 
-This is the Wiki of [Development of a lightweight class-conditional image generation GAN, through knowledge distillation](https://summerofcode.withgoogle.com/programs/2022/projects/bCmHAPIL).
+This is the Wiki of [Train a DL model for synthetic data generation for model optimization](https://summerofcode.withgoogle.com/programs/2022/projects/bCmHAPIL).
 
 This project is implemented as a Google Summer of Code 2022 Project, under the auspices of Intel's OpenVINO Toolkit organization.
