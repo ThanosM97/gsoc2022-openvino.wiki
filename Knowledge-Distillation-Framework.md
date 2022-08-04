@@ -5,7 +5,7 @@ Training a GAN from scratch is an intricate procedure [[1]](#1), especially on c
 
 <a id="1">[1]</a> Salimans, Tim, et al. "Improved techniques for training gans." Advances in neural information processing systems 29 (2016).
 
-<a id="2">[2]</a> J. Deng, W. Dong, R. Socher, L.-J. Li, K. Li and L. Fei-Fei, ImageNet: A Large-Scale Hierarchical Image Database. IEEE Computer Vision and Pattern Recognition (CVPR), 2009
+<a id="2">[2]</a> Brock, Andrew, Jeff Donahue, and Karen Simonyan. "Large scale GAN training for high fidelity natural image synthesis." arXiv preprint arXiv:1809.11096 (2018).
 
 <a id="3">[3]</a> Kang, Minguk, et al. "Rebooting acgan: Auxiliary classifier gans with stable training." Advances in Neural Information Processing Systems 34 (2021): 23505-23518.
 
