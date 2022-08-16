@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://user-images.githubusercontent.com/41332813/184851786-cb66dc32-7977-4d27-8533-62ddec27b235.jpg" alt="DiStyleGAN" width="800"/>
+<img src="https://user-images.githubusercontent.com/41332813/184858308-755c8fb6-c7a8-4eb0-bdb4-ed9476187557.jpg" alt="DiStyleGAN" width="800"/>
 </p>
 <p align="center"> Overview of DiStyleGAN's architecture</p>
 
