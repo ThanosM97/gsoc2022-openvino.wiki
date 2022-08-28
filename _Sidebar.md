@@ -12,6 +12,7 @@
         * [Student Network](./Student-Network)
     * Code
         * [Training](./Training)
+        * [Image Generation](./Image-Generation)
         * [Evaluation](./Evaluation)
 * PART II
 
