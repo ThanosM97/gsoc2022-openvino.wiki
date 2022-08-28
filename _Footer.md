@@ -12,8 +12,8 @@
         * [Dataset](./CIFAR10)
         * [Teacher Network](./Teacher-Network)
         * [Student Network](./Student-Network)
+    * Code
+        * [Training](./Training)
+        * [Image Generation](./Image-Generation)
+        * [Evaluation](./Evaluation)
 * PART II
-* Code
-    * Getting Started
-    * Training
-    * Evaluation
