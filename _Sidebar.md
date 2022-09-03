@@ -15,4 +15,10 @@
         * [Image Generation](./Image-Generation)
         * [Evaluation](./Evaluation)
 * PART II
+    * [Model Optimization](./Model-Optimization)
+    * [OpenVINO Toolkit](./OpenVINO)
+    * [Experiments](./Experiments)
+        * [PyTorch Models](./PyTorch-Models)
+        * [Calibration Datasets](./Calibration-Datasets)
+        * [Results](./Results)
 
