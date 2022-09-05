@@ -1,4 +1,4 @@
-The results for the Default and Accuracy-aware quantization algorithms presented below are obtained using the [defaultQuantization.ipynb](https://github.com/ThanosM97/gsoc2022-openvino/blob/main/optimization/defaultQuantization.ipynb) and [accuracyQuantization.ipynb](https://github.com/ThanosM97/gsoc2022-openvino/blob/main/optimization/defaultQuantization.ipynb) notebooks, respectively.
+The results for the Default and Accuracy-aware quantization algorithms presented below are obtained using the [defaultQuantization.ipynb](https://github.com/ThanosM97/gsoc2022-openvino/blob/main/optimization/defaultQuantization.ipynb) and [accuracyQuantization.ipynb](https://github.com/ThanosM97/gsoc2022-openvino/blob/main/optimization/defaultQuantization.ipynb) notebooks, respectively. The quantized models can be found [here](https://drive.google.com/file/d/1qFV-eE1omAFtpL13z5sIsjQhwJ1wrHwG/view?usp=sharing).
 
 ## Default Quantization
 The results of the default quantization method are presented on Table 1. The accuracy is calculated on the official CIFAR-10 test set.
