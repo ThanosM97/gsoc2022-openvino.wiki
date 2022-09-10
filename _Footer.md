@@ -1,7 +1,7 @@
 # Table of Contents
 
 * [Home](.)
-* Timeline
+* [Timeline](./Timeline)
 * PART I
     * [Conditional Image Generation](./Conditional-Image-Generation)
     * [Knowledge Distillation](./Knowledge-Distillation-Framework)
